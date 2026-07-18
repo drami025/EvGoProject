@@ -1,0 +1,30 @@
+query GetCharacters(
+    $nameFilter: FilterCharacter,
+    $page: Int!
+) {
+    characters(filter: $nameFilter, page: $page) {
+        info {
+            pages
+            count
+            next
+            prev
+        }
+
+        results {
+            id
+            name
+            status
+            species
+            type
+            gender
+            created
+            origin {
+                name
+            }
+            location {
+                name
+            }
+            image
+        }
+    }
+}

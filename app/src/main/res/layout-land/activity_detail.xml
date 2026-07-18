@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/root">
+    <ImageView
+        android:id="@+id/character_image"
+        android:contentDescription="@string/character_image"
+        android:layout_height="0dp"
+        android:layout_width="0dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/details_layout"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"/>
+    <LinearLayout
+        android:id="@+id/details_layout"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/character_image"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent">
+        <TextView
+            android:id="@+id/character_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="8dp"
+            android:textSize="20sp"/>
+        <TableLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="8dp"
+            android:stretchColumns="1">
+            <TableRow android:paddingVertical="4dp">
+                <TextView
+                    android:text="@string/species"
+                    android:textSize="16sp" />
+                <TextView
+                    android:id="@+id/species_value"
+                    android:textSize="16sp"
+                    android:gravity="end"/>
+            </TableRow>
+            <TableRow android:paddingVertical="4dp">
+                <TextView
+                    android:textSize="16sp"
+                    android:text="@string/status" />
+                <TextView
+                    android:id="@+id/status_value"
+                    android:textSize="16sp"
+                    android:gravity="end"/>
+            </TableRow>
+            <TableRow android:paddingVertical="4dp">
+                <TextView
+                    android:textSize="16sp"
+                    android:text="@string/origin"/>
+                <TextView
+                    android:id="@+id/origin_value"
+                    android:gravity="end"
+                    android:textSize="16sp" />
+            </TableRow>
+            <TableRow android:paddingVertical="4dp">
+                <TextView
+                    android:textSize="16sp"
+                    android:text="@string/created_at" />
+                <TextView
+                    android:id="@+id/created_value"
+                    android:textSize="16sp"
+                    android:gravity="end"/>
+            </TableRow>
+        </TableLayout>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

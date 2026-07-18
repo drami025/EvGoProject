@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">EvGoProject</string>
+
+    <string name="image_loading_error">Could not load image</string>
+    <string name="image_error_retry">Retry</string>
+    <string name="page_load_error_msg">Page could not load</string>
+    <string name="search_characters">Search characters</string>
+
+    <!-- Details Screen -->
+    <string name="species_label">Species</string>
+    <string name="status_label">Status</string>
+    <string name="origin_label">Origin</string>
+    <string name="type_label">Type</string>
+    <string name="created_label">Created</string>
+    <string name="character_image">Character Image</string>
+    <string name="species">Species</string>
+    <string name="status">Status</string>
+    <string name="origin">Origin</string>
+    <string name="created_at">Created At</string>
+</resources>
